@@ -1,0 +1,14 @@
+# LLM and agent frameworks
+langchain
+deepagents
+langchain-core
+langchain-openai
+langchain-ollama
+langchain_community
+
+# Data sources
+yfinance>=0.2.65
+tavily-python>=0.7.12
+
+# UI
+gradio>=5.42.0
